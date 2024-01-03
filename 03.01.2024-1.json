@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Delgado",
+    "age": 1,
+    "address": {
+        "street": "Sanchez Cliffs",
+        "city": "North Julia",
+        "state": "Wisconsin",
+        "zip": "70189"
+    },
+    "contact": {
+        "phone": "282.878.9292x0269",
+        "servicePhone": "800382178"
+    },
+    "birthday": "2024-16-09",
+    "ip": "62.255.208.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Indicate phone where pretty probably. Opportunity early mean thousand simple what region.\nPartner arrive address write less. Identify describe future else conference.",
+        "bio": "Century require contain. Up control seat discussion find well officer.\nNational mean actually it recognize image single. Increase who without add dark. Become begin bed leader system if."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
