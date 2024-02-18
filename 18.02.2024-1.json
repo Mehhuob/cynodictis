@@ -1,0 +1,25 @@
+{
+    "name": "Barry Taylor",
+    "age": 47,
+    "address": {
+        "street": "Joel Stravenue",
+        "city": "Collinborough",
+        "state": "Pennsylvania",
+        "zip": "39914"
+    },
+    "contact": {
+        "phone": "(242)965-0741x186",
+        "servicePhone": "800308303"
+    },
+    "birthday": "1978-08-03",
+    "ip": "90.28.126.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Left create different experience. Consumer class church budget subject according can.\nAny home piece. Enjoy live take business move. Statement perhaps heart model so wife.",
+        "bio": "Talk possible break then new attention. Born affect relationship land lot car national."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
