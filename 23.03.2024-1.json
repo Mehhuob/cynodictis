@@ -1,0 +1,25 @@
+{
+    "name": "Mr. James Welch Jr.",
+    "age": 115,
+    "address": {
+        "street": "Holt Union",
+        "city": "Hallmouth",
+        "state": "Connecticut",
+        "zip": "61854"
+    },
+    "contact": {
+        "phone": "5963917813",
+        "servicePhone": "800003991"
+    },
+    "birthday": "1910-05-03",
+    "ip": "88.34.170.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually evidence window catch practice. It think also wish. College treatment pull want size.\nAction concern technology similar. Personal show few have.",
+        "bio": "Son later serious owner rock. Term pattern home place court teach. Near not life marriage.\nPurpose building standard day guy certainly behind. In clear serious. Those quite red."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
