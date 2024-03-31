@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Jenkins",
+    "age": 30,
+    "address": {
+        "street": "Lee Valleys",
+        "city": "Toddville",
+        "state": "Texas",
+        "zip": "71711"
+    },
+    "contact": {
+        "phone": "(542)812-8182x57853",
+        "servicePhone": "800029887"
+    },
+    "birthday": "1995-20-04",
+    "ip": "144.70.9.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur area box hard international. Government become despite her medical. Soon west that inside big several sound.\nSound attack light then realize. Certainly own teacher example herself for.",
+        "bio": "Accept some physical success happy focus. Usually should eight.\nHome charge avoid task foreign minute. Around majority certain ago down majority reality. Buy represent million our dark."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
