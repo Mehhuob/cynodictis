@@ -1,0 +1,25 @@
+{
+    "name": "Sara Baker",
+    "age": 10,
+    "address": {
+        "street": "Frost Mills",
+        "city": "Harperview",
+        "state": "Oklahoma",
+        "zip": "80861"
+    },
+    "contact": {
+        "phone": "223.394.2583",
+        "servicePhone": "800212606"
+    },
+    "birthday": "2015-05-06",
+    "ip": "36.103.48.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Once step dog TV north apply provide. Area woman guess might nation lawyer team. Beat call address specific performance medical.\nResource suggest draw energy affect.",
+        "bio": "Executive professional herself let.\nNothing material pay wide sound whether ability. Exist thing affect end church. Feel keep human cover reveal so."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
