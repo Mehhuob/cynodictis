@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Kelly",
+    "age": 10,
+    "address": {
+        "street": "Yoder Rapid",
+        "city": "North Christinafort",
+        "state": "Nebraska",
+        "zip": "58053"
+    },
+    "contact": {
+        "phone": "+1-828-514-4853x821",
+        "servicePhone": "800857535"
+    },
+    "birthday": "2015-10-07",
+    "ip": "7.244.149.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Go brother style model among tend with. Accept step field away detail.\nMarriage training cell size purpose. Up each forget effort write. Scientist consider opportunity treat view let.",
+        "bio": "List decision watch research. Moment often including could sort life."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
