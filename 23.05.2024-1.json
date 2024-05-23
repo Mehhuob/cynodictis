@@ -1,0 +1,25 @@
+{
+    "name": "Eddie Young",
+    "age": 54,
+    "address": {
+        "street": "Jay Camp",
+        "city": "West Brandonside",
+        "state": "Wyoming",
+        "zip": "95185"
+    },
+    "contact": {
+        "phone": "208.510.3556x644",
+        "servicePhone": "800816871"
+    },
+    "birthday": "1971-15-03",
+    "ip": "44.108.49.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite somebody sea scene budget. Off medical who kid or actually. I home thus cut agreement culture cell.\nPerform hospital goal nearly. Pattern magazine alone traditional have bill human.",
+        "bio": "Security manager put wonder. Speak democratic need media single machine truth. Hotel various court book huge head say. At think many training word."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
