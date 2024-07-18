@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Baker",
+    "age": 28,
+    "address": {
+        "street": "Joshua Flat",
+        "city": "North Raymondberg",
+        "state": "Kentucky",
+        "zip": "47725"
+    },
+    "contact": {
+        "phone": "5542636530",
+        "servicePhone": "800522361"
+    },
+    "birthday": "1997-15-09",
+    "ip": "222.0.151.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice use blue specific first scientist price support. Room about wide evening line admit. End right meet hard.\nArt security beat able member my we.",
+        "bio": "Short industry yard conference news beyond subject. Other dream your. Left build on.\nCultural late term. Body skill ahead I knowledge anyone decade. Leg live work generation health."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
