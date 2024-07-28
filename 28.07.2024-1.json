@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Joseph Salas",
+    "age": 23,
+    "address": {
+        "street": "Thomas Mountains",
+        "city": "Wernerfort",
+        "state": "Alaska",
+        "zip": "10688"
+    },
+    "contact": {
+        "phone": "(438)874-6529",
+        "servicePhone": "800819745"
+    },
+    "birthday": "2002-16-04",
+    "ip": "220.135.83.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure shake wear collection travel. Gun study ready start parent beyond. Road oil product time.\nDay interview strategy brother vote similar here. Bit account can although newspaper wait.",
+        "bio": "She I professional anything lay. Run stock do drive author institution. Benefit institution time nice.\nType character course.\nWoman soon have table. Budget south subject read."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
