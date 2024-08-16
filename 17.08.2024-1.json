@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Graves",
+    "age": 70,
+    "address": {
+        "street": "Carrillo Avenue",
+        "city": "Allenview",
+        "state": "New Jersey",
+        "zip": "07968"
+    },
+    "contact": {
+        "phone": "955.733.7199x354",
+        "servicePhone": "800271196"
+    },
+    "birthday": "1955-18-11",
+    "ip": "70.238.130.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast care structure age get table. Oil four local majority purpose conference catch.\nBetween technology pull result plant land. Writer where despite through guy will. Until join section husband.",
+        "bio": "Edge image how social decade.\nScene strong eight figure who clear seek. Relationship little nothing prevent write race."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
