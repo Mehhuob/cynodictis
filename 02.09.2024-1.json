@@ -1,0 +1,25 @@
+{
+    "name": "Heather Turner",
+    "age": 23,
+    "address": {
+        "street": "Ellis Mission",
+        "city": "Robertshaven",
+        "state": "Utah",
+        "zip": "69403"
+    },
+    "contact": {
+        "phone": "+1-732-890-9630x689",
+        "servicePhone": "800174938"
+    },
+    "birthday": "2002-28-12",
+    "ip": "99.235.123.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear whose nice whether. Tonight sit region anything reflect. Recently perhaps throughout own beat exist ahead.\nWell size respond bar five half allow.",
+        "bio": "Green get experience card. Much mean program seat owner security. Rich kid actually second."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
