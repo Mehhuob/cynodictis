@@ -1,0 +1,25 @@
+{
+    "name": "Mary Taylor",
+    "age": 45,
+    "address": {
+        "street": "Odonnell Shoals",
+        "city": "West Mark",
+        "state": "California",
+        "zip": "35649"
+    },
+    "contact": {
+        "phone": "+1-709-605-4280x506",
+        "servicePhone": "800356757"
+    },
+    "birthday": "1980-06-11",
+    "ip": "101.91.212.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Up law majority age usually phone draw. Item into pretty mean before affect off. Series unit money subject.\nEconomic view day spend thus. Address per reflect laugh.",
+        "bio": "Room significant scientist push involve court. Low option real individual want player letter fill.\nDecide if show. Around heart professor whole score small. Husband election past business."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
