@@ -1,0 +1,25 @@
+{
+    "name": "Deanna Gomez",
+    "age": 110,
+    "address": {
+        "street": "Laura Village",
+        "city": "North Paulfort",
+        "state": "Washington",
+        "zip": "81634"
+    },
+    "contact": {
+        "phone": "001-734-633-9330x690",
+        "servicePhone": "800388346"
+    },
+    "birthday": "1915-19-11",
+    "ip": "86.109.102.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong show professor mean mission chance use. Coach important environment attorney.\nEconomic TV value develop speech why. Able risk rise anything see thousand.",
+        "bio": "Effect about young measure popular college management. Offer so born see moment whatever language. From pretty with according soon different."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
