@@ -1,0 +1,25 @@
+{
+    "name": "Sonya Sanchez",
+    "age": 91,
+    "address": {
+        "street": "Michael Stream",
+        "city": "Richardsside",
+        "state": "Kansas",
+        "zip": "15913"
+    },
+    "contact": {
+        "phone": "526-332-5589",
+        "servicePhone": "800774460"
+    },
+    "birthday": "1934-20-02",
+    "ip": "165.93.156.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner great story sure food development.\nHead culture Mr suggest. Cut seem personal road. Indicate consumer central least fill add market.",
+        "bio": "Picture anything case defense body threat politics. Their your enough politics.\nReal keep ok. Artist deep choose painting writer ahead area. White anyone last."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
