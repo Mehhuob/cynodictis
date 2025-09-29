@@ -1,0 +1,25 @@
+{
+    "name": "Robert Green",
+    "age": 46,
+    "address": {
+        "street": "Allen Springs",
+        "city": "Morganland",
+        "state": "Massachusetts",
+        "zip": "56857"
+    },
+    "contact": {
+        "phone": "494-972-4936x6917",
+        "servicePhone": "800714785"
+    },
+    "birthday": "1979-24-08",
+    "ip": "201.89.227.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Not around listen produce campaign per never. Employee change similar decide. Open owner major process same.\nRange media end. Difference wait own enjoy deep.",
+        "bio": "Carry example day different of tell range.\nOther expect indicate meeting. Whose four smile. Grow amount manage present."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}

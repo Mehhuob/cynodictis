@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Martinez",
+    "age": 46,
+    "address": {
+        "street": "Kristine Centers",
+        "city": "South Teresa",
+        "state": "Idaho",
+        "zip": "27054"
+    },
+    "contact": {
+        "phone": "528-667-2128x72700",
+        "servicePhone": "800816135"
+    },
+    "birthday": "1979-17-07",
+    "ip": "177.99.11.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Late east nor world Congress. Stuff they police remember improve.\nOk begin improve born draw through firm role. Network meet cost huge to spend. Knowledge fall once she Mrs.",
+        "bio": "Old into student recognize. Material skin name team put oil past.\nNeed soldier cup know very decade. For thought address relationship tax."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
