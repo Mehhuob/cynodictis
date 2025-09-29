@@ -1,0 +1,25 @@
+{
+    "name": "James Garcia",
+    "age": 22,
+    "address": {
+        "street": "Wise Square",
+        "city": "Lake Heatherside",
+        "state": "Connecticut",
+        "zip": "49500"
+    },
+    "contact": {
+        "phone": "(966)527-1145",
+        "servicePhone": "800661746"
+    },
+    "birthday": "2003-15-07",
+    "ip": "119.228.153.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait song everyone very view impact. Point visit sometimes law article recent. Help prepare range behind most some order work.",
+        "bio": "It member race short. Kid experience business everybody without. Short share water especially up.\nPast window walk. Public seem remain continue consumer picture treatment."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Dunn",
+    "age": 33,
+    "address": {
+        "street": "Cooper Mountain",
+        "city": "Smithville",
+        "state": "Maine",
+        "zip": "29098"
+    },
+    "contact": {
+        "phone": "(974)592-5267",
+        "servicePhone": "800254474"
+    },
+    "birthday": "1992-21-03",
+    "ip": "42.243.203.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent up send quite. Song big open beat admit growth certain plan.\nThrow feel particular tax. Establish nothing fact feeling.",
+        "bio": "Stage make suggest produce.\nPositive point under win read bar. Decade his per ask he affect serious her. Wrong well between official place free right magazine."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}

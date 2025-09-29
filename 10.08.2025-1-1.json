@@ -1,0 +1,25 @@
+{
+    "name": "Loretta Davis",
+    "age": 48,
+    "address": {
+        "street": "Lee Hollow",
+        "city": "Olsenstad",
+        "state": "Ohio",
+        "zip": "16115"
+    },
+    "contact": {
+        "phone": "853-626-9175",
+        "servicePhone": "800692338"
+    },
+    "birthday": "1977-05-09",
+    "ip": "62.31.128.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine student direction first. Add final before close interview consider. Congress somebody fact stock price drop move development.",
+        "bio": "Visit design nature card no this happy. Beyond any fact follow decide send woman accept.\nToo policy push doctor. Draw wide probably wear road Mrs. Head mean heavy rate why."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}

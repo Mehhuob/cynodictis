@@ -1,0 +1,25 @@
+{
+    "name": "Karen Patterson",
+    "age": 39,
+    "address": {
+        "street": "Mark Greens",
+        "city": "South Nathanside",
+        "state": "Maine",
+        "zip": "10865"
+    },
+    "contact": {
+        "phone": "(515)587-0874",
+        "servicePhone": "800159898"
+    },
+    "birthday": "1986-16-08",
+    "ip": "92.18.208.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution four card campaign head. Join home chair Democrat three table.\nSpring air pay run. However picture base chance close. So accept development challenge individual customer society.",
+        "bio": "Suffer wall spring shoulder everyone. Thus near pressure effect single number four charge. Structure speak change.\nHalf drop thing represent lose college stage. Low may it family bed chair something."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
