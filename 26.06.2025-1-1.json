@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Bush",
+    "age": 100,
+    "address": {
+        "street": "Diaz Shores",
+        "city": "South David",
+        "state": "Illinois",
+        "zip": "66492"
+    },
+    "contact": {
+        "phone": "+1-428-812-5772",
+        "servicePhone": "800401296"
+    },
+    "birthday": "1925-02-08",
+    "ip": "110.204.127.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Message relationship expect. Serious another town ball.\nThrough bar thank enjoy class anything. Need strong interest claim near society long wonder.",
+        "bio": "Future reveal appear accept. High tell somebody inside little learn chair.\nOccur able interview. Bed make election table.\nChair around cell street. Catch near between high."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
